@@ -10,7 +10,7 @@ function formatTimeDisplay(seconds) {
 
   return `${pad(totalHours)}:${pad(remainingMinutes)}:${pad(remainingSeconds)}`;
 }
-
+console.log(formatTimeDisplay(61));
 // You will need to play computer with this example - use the Python Visualiser https://pythontutor.com/visualize.html#mode=edit
 // to help you answer these questions
 
@@ -22,13 +22,14 @@ function formatTimeDisplay(seconds) {
 // Call formatTimeDisplay with an input of 61, now answer the following:
 
 // b) What is the value assigned to num when pad is called for the first time?
-// =============> write your answer here ANSWER: the value assigned to num is the value of totalHours.
+// =============> write your answer here: the first time pad is called num = 0.
 
 // c) What is the return value of pad is called for the first time?
-// =============> write your answer here ANSWER: The return value of pad called for the first time is 00.
+// =============> write your answer here: The return value of pad called for the first time is 00.
 
 // d) What is the value assigned to num when pad is called for the last time in this program?  Explain your answer
-// =============> write your answer here ANSWER: The value assigned to pad when is called for the last time is the value pf remainingSeconds.
+// =============> write your answer here: the last call is pad(remainingSeconds), and we have that
+//is equal to 61 % 60, so the value assigned to num is 1.
 
 // e) What is the return value assigned to num when pad is called for the last time in this program?  Explain your answer
-// =============> write your answer here ANSWER: the return value to num when pad is called for the last time is 01.
+// =============> write your answer here: the return value to num when pad is called for the last time is 01.

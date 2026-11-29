@@ -11,7 +11,7 @@ function formatAs12HourClock(time) {
     return `${time} pm`;
   }
   if (hours > 12) {
-    return `${hours - 12}${time.slice(2)} pm`;
+    return `${String(hours - 12).padStart(2, `0`)}${time.slice(2)} pm`;
   }
   return `${time} am`;
 }
@@ -30,8 +30,38 @@ console.assert(
   `current output: ${currentOutput2}, target output: ${targetOutput2}`
 );
 
+const currentOutput3 = formatAs12HourClock("13:00");
+const targetOutput3 = "01:00 pm";
+console.assert(
+  currentOutput3 === targetOutput3,
+  `current output: ${currentOutput3}, target output: ${targetOutput3}`
+);
+
+const currentOutput4 = formatAs12HourClock("00:00");
+const targetOutput4 = "12:00 am";
+console.assert(
+  currentOutput4 === targetOutput4,
+  `current output: ${currentOutput4}, target output: ${targetOutput4}`
+);
+
+const currentOutput5 = formatAs12HourClock("12:30");
+const targetOutput5 = "12:30 pm";
+console.assert(
+  currentOutput5 === targetOutput5,
+  `current output: ${currentOutput5}, target output: ${targetOutput5}`
+);
+
+const currentOutput6 = formatAs12HourClock("00:45");
+const targetOutput6 = "12:45 am";
+console.assert(
+  currentOutput6 === targetOutput6,
+  `current output: ${currentOutput6}, target output: ${targetOutput6}`
+);
+
 console.log(formatAs12HourClock("00:00"));
 console.log(formatAs12HourClock("23:00"));
 console.log(formatAs12HourClock("01:00"));
 console.log(formatAs12HourClock("13:00"));
 console.log(formatAs12HourClock("08:00"));
+console.log(formatAs12HourClock("12:30"));
+console.log(formatAs12HourClock("00:45"));
