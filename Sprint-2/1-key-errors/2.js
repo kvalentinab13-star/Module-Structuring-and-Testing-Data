@@ -1,20 +1,17 @@
-
-// Predict and explain first BEFORE you run any code...
-
-// this function should square any number but instead we're going to get an error
-
-// =============> write your prediction of the error here
-
-function square(3) {
-    return num * num;
-}
-
+/*ANSWER: We are getting an error because we haven`t assign a  value to num and we are defining the function with 3 
+ but we should use it to call the function*/
 // =============> write the error message here
+/*Uncaught SyntaxError: Unexpected number
+>     return num * num;
+    return num * num;
+    ^^^^^^
 
-// =============> explain this error message here
-
-// Finally, correct the code to fix the problem
-
-// =============> write your new code here
-
-
+Uncaught SyntaxError: Illegal return statement
+> }
+*/
+/*This error is saying that we have write a number in the function definition and we need a name. 
+ The second one is because of the first error that don`t recognize clearly the return inside the function. */
+function square(num) {
+  return num * num;
+}
+console.log(square(3));

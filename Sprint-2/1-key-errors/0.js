@@ -1,13 +1,10 @@
-// Predict and explain first...
-//  =============> write your prediction here
+/* ANSWER: 
+Before running the code i think that it might be an error because in line 10 we are trying to declare again
+ str with let, and we are in the same scope */
 
-// call the function capitalise with a string input
-// interpret the error message and figure out why an error is occurring
-
+/* After running the code it identify  one error, Identifier 'str' has already been declared.
+To solve this problem we should just assign the new value to str wthout declare it again. */
 function capitalise(str) {
-  let str = `${str[0].toUpperCase()}${str.slice(1)}`;
+  str = `${str[0].toUpperCase()}${str.slice(1)}`;
   return str;
 }
-
-// =============> write your explanation here
-// =============> write your new code here
