@@ -25,3 +25,24 @@ test("should return '11th' for 11", () => {
 test("should return '21st' for 21", () => {
   expect(getOrdinalNumber(21)).toEqual("21st");
 });
+
+//Case 4: Identify the ordinal number for 2
+// When the number is 2,
+// Then the function should return "2nd"
+test("should return '2nd' for 2", () => {
+  expect(getOrdinalNumber(2)).toEqual("2nd");
+});
+
+//Case 4: Identify the ordinal number for 13
+// When the number is 13,
+// Then the function should return "13th"
+test("should return '13th' for 13", () => {
+  expect(getOrdinalNumber(13)).toEqual("13th");
+});
+
+//Case 5: Identify the ordinal number for 111
+// When the number is 111,
+// Then the function should return "111th"
+test("should return '111th' for 111", () => {
+  expect(getOrdinalNumber(111)).toEqual("111th");
+});

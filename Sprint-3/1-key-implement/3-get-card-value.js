@@ -12,9 +12,9 @@ function getCardValue(card) {
 
   if (rank === "A") return 11;
 
-  if (rank >= "2" && rank <= "9") return Number(rank);
+  if (rank >= 2 && rank <= 9) return Number(rank);
 
-  if (rank === "10" || rank === "J" || rank === "Q" || rank === "K") return 10;
+  if (rank === 10 || rank === "J" || rank === "Q" || rank === "K") return 10;
 
   throw new Error("Invalid card rank");
 }

@@ -6,33 +6,33 @@ test("should return 11 for Ace of Spades", () => {
 });
 
 // Case 2: Handle Number Cards (2-10):
-test("should return for five of hearts", () => {
+test("should return 5 for five of hearts", () => {
   const fiveofHearts = getCardValue("5♥");
   expect(fiveofHearts).toEqual(5);
 });
 
-test("should return for seven of spades", () => {
+test("should return 7 for seven of spades", () => {
   const sevenofSpades = getCardValue("7♠");
   expect(sevenofSpades).toEqual(7);
 });
 
 // Case 3: Handle Face Cards (J, Q, K):
-test("should return for face cards", () => {
-  const faceCards = getCardValue("10♠");
-  expect(faceCards).toEqual(10);
+test("should return 10 for ten of spades", () => {
+  const tenofSpades = getCardValue("10♠");
+  expect(tenofSpades).toEqual(10);
 });
 
-test("should return for jack cards", () => {
+test("should return 10 for jack cards", () => {
   const jack = getCardValue("J♠");
   expect(jack).toEqual(10);
 });
 
-test("should return for queen cards", () => {
+test("should return 10 for queen cards", () => {
   const queen = getCardValue("Q♥");
   expect(queen).toEqual(10);
 });
 
-test("should return for king cards", () => {
+test("should return 10 for king cards", () => {
   const king = getCardValue("K♦");
   expect(king).toEqual(10);
 });
