@@ -1,20 +1,12 @@
-// Predict and explain first...
+/* ANSWER: Before running the code i think that the error is in the line 11 because we are trying to declare 
+decimalNumber with const, when it has been already declared in the function. */
 
-// Why will an error occur when this program runs?
-// =============> write your prediction here
-
-// Try playing computer with the example to work out what is going on
-
+/* When we run the code it identifies that the error is the line const decimalNumber = 0.5 
+because is trying to declare the variable with the same name as the parameter. 
+to solve this we delete that line, we keep the paramater and pass the 0.5 when we call the function*/
 function convertToPercentage(decimalNumber) {
-  const decimalNumber = 0.5;
   const percentage = `${decimalNumber * 100}%`;
-
   return percentage;
 }
-
-console.log(decimalNumber);
-
-// =============> write your explanation here
-
-// Finally, correct the code to fix the problem
-// =============> write your new code here
+console.log(convertToPercentage(0.5)); // "50%"
+console.log(convertToPercentage(0.25)); // "25%"
